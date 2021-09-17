@@ -1,1 +1,7 @@
-Database Schema
+`users`
+
+`books`
+
+`reviews`
+
+`likes`
