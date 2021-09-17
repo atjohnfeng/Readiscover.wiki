@@ -24,7 +24,7 @@
 |--------------|-----------|-----------------------|
 | `id`         | integer   | not null, primary key |
 | `book_id`    | integer   | not null, indexed, foreign key     |
-| `author_id`  | integer   | not null, indexed, foreign key     |
+| `reviewer_id`  | integer   | not null, indexed, foreign key     |
 | `rating`     | integer   | not null              |
 | `review`     | text      |                       |
 | `created_at` | datetime | not null               |
@@ -37,6 +37,7 @@
 | `id`         | integer   | not null, primary key  |
 | `book_id`    | integer   | not null, indexed, foreign key      |
 | `user_id`    | integer   | not null, indexed, foreign key      |
+| `review_id`  | integer  | indexed, foreign key      |
 | `status`     | string    | not null, only: read, to be read |
 | `created_at` | datetime  | not null               |
 | `updated_at` | datetime  | not null               |
