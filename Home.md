@@ -1,7 +1,6 @@
 Welcome to the Readiscover wiki!
 
-# Readiscover Design Docs #
+# Readiscover Design Docs
 
-[MVP List](https://github.com/atjohnfeng/Readiscover/wiki/MVP-List)
-
-[Database Schema]()
+- [MVP List](https://github.com/atjohnfeng/Readiscover/wiki/MVP-List)
+- [Database Schema]()
