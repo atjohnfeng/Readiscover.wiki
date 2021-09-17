@@ -10,9 +10,8 @@ Readiscover is a Goodreads clone, a social media platform where users can log bo
 - Logged in users can log books as read or to be read
 ### 4. Reviews
 - Logged in users will be able to review books.
-### 5. Likes and Comments
-- Users will be able to able like other user's reviews
-- Users will be able to leave comments on another user's review
+### 5. Profiles
+- Users will be able to review another user's profile.
 ### 6. Search
 - Users will be able to search for books by Title or Author
 ### 7. Production README
