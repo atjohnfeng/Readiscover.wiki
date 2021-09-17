@@ -12,6 +12,38 @@
 
 ## `books`
 
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| `id`        | integer   | not null, primary key |
+| `title`     | string    | not null, indexed     |
+| `author_id` | integer   | not null, indexed     |
+
 ## `reviews`
 
-## `likes`
+| column name  | data type | details               |
+|--------------|-----------|-----------------------|
+| `id`         | integer   | not null, primary key |
+| `book_id`    | integer   | not null, indexed     |
+| `author_id`  | integer   | not null, indexed     |
+| `rating`     | integer   | not null              |
+| `review`     | text      |                       |
+| `created_at` | datetime | not null               |
+| `updated_at` | datetime  | not null              |
+
+## `user's books`
+
++--------------+-----------+------------------------+
+| column name  | data type | details                |
++--------------+-----------+------------------------+
+| `id`         | integer   | not null, primary key  |
++--------------+-----------+------------------------+
+| `book_id`    | integer   | not null, indexed      |
++--------------+-----------+------------------------+
+| `user_id`    | integer   | not null, indexed      |
++--------------+-----------+------------------------+
+| `status`     | string    | only: read, to be read |
++--------------+-----------+------------------------+
+| `created_at` | datetime  | not null               |
++--------------+-----------+------------------------+
+| `updated_at` | datetime  | not null               |
++--------------+-----------+------------------------+
