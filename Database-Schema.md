@@ -37,6 +37,6 @@
 | `id`         | integer   | not null, primary key  |
 | `book_id`    | integer   | not null, indexed      |
 | `user_id`    | integer   | not null, indexed      |
-| `status`     | string    | only: read, to be read |
+| `status`     | string    | not null, only: read, to be read |
 | `created_at` | datetime  | not null               |
 | `updated_at` | datetime  | not null               |
