@@ -50,7 +50,13 @@
             }
         },
         usersBooks: {
-
+            1: {
+                id: 1,
+                userId: 1,
+                bookId: 1,
+                reviewId: 1,
+                status: "read"
+            }
         }
     },
     ui: {
