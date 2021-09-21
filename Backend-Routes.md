@@ -1,1 +1,3 @@
-Backend
+### HTML
+
+* ```GET /``` ```StaticPagesController#root```
