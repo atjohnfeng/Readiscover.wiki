@@ -51,12 +51,12 @@
                 status: "read",
             }
         },
-        bookshelves: {
+        user's books: {
             1: {
                 id: 1,
                 userId: 1,
-                bookIds: [1, 2],
-                reviewId: [1, 3]
+                bookIds: 1,
+                reviewId: 1
             }
         }
     },
