@@ -34,7 +34,7 @@
                 bookId: 1,
                 reviewerId: 1,
                 review: "I wrote this book and it is amazing.",
-                status: read,
+                status: "read",
             }
             2: {
                 id: 2,
@@ -48,7 +48,7 @@
                 rating: 5,
                 bookId: 2,
                 reviewerId: 1
-                status: read,
+                status: "read",
             }
         },
         bookshelves: {
