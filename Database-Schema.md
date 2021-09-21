@@ -32,7 +32,7 @@
 | `created_at` | datetime | not null               |
 | `updated_at` | datetime  | not null              |
 
-## `bookshelves`
+## `user's books`
 
 | column name  | data type | details                |
 |--------------|-----------|------------------------|
