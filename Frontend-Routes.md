@@ -10,8 +10,7 @@
 
 ```/users/:userId```
 * ProfileComponent
-* UsersBooks
-* UsersRecentActivity
+* UserShow
 
 ```/books/:bookId/```
 * BookShow
