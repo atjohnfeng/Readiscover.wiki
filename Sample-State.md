@@ -34,6 +34,7 @@
                 bookId: 1,
                 reviewerId: 1,
                 review: "I wrote this book and it is amazing.",
+                status: read,
             }
             2: {
                 id: 2,
@@ -47,15 +48,15 @@
                 rating: 5,
                 bookId: 2,
                 reviewerId: 1
+                status: read,
             }
         },
-        usersBooks: {
+        bookshelves: {
             1: {
                 id: 1,
                 userId: 1,
-                bookId: 1,
-                reviewId: 1,
-                status: "read"
+                bookIds: [1, 2],
+                reviewId: [1, 3]
             }
         }
     },
