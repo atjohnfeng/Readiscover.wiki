@@ -42,7 +42,7 @@
 | column name  | data type | details                |
 |--------------|-----------|------------------------|
 | `id`         | integer   | not null, primary key  |
-| `type`     | string    | not null |
+| `name`     | string    | not null |
 | `user_id`    | integer   | not null, indexed, foreign key      |
 | `book_ids`    | array   | foreign key     |
 | `created_at` | datetime  | not null               |
