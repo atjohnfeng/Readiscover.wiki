@@ -20,6 +20,8 @@
                 title: "Book One",
                 authorId: 1,
                 coverImg: "book1.png",
+                publishedDate: "10/14/2020"
+                description: "The start of the numbers trilogy, Book One is riveting as protagonist Won One goes on a journey to collect three rings.",
             }
             2: {
                 id: 2,
@@ -51,12 +53,12 @@
                 status: "read",
             }
         },
-        user's books: {
+        bookshelves: {
             1: {
                 id: 1,
+                name: 'read',
                 userId: 1,
-                bookIds: 1,
-                reviewId: 1
+                bookIds: [1, 2]
             }
         }
     },
