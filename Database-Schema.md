@@ -17,9 +17,10 @@
 |-------------|-----------|-----------------------|
 | `id`        | integer   | not null, primary key |
 | `title`     | string    | not null, indexed     |
-| `author` | string   | not null, indexed, foreign key |
+| `author` | string   | not null, indexed, foreign key | 
 | `published_date` | string | |
 | `cover_img_url`| string | |
+| `description`| text | |
 
 ## `reviews`
 
@@ -33,14 +34,13 @@
 | `created_at` | datetime | not null               |
 | `updated_at` | datetime  | not null              |
 
-## `user's books`
+## `bookshelves`
 
 | column name  | data type | details                |
 |--------------|-----------|------------------------|
 | `id`         | integer   | not null, primary key  |
-| `book_id`    | integer   | not null, indexed, foreign key      |
+| `type`     | string    | not null |
 | `user_id`    | integer   | not null, indexed, foreign key      |
-| `review_id`  | integer  | indexed, foreign key      |
-| `status`     | string    | not null, only: read, to be read |
+| `book_ids`    | array   | foreign key     |
 | `created_at` | datetime  | not null               |
 | `updated_at` | datetime  | not null               |
