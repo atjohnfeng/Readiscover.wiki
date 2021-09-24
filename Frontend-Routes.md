@@ -13,10 +13,13 @@
 * UserShow
 
 ```/users/:userId/bookshelves```
-*BookshelvesShow
+* BookshelvesShow
+
+```/users/:userId/bookshelves/new```
+* BookshelfForm
 
 ```/users/:userId/bookshelves/:bookshelfId```
-*BookshelfShow
+* BookshelfShow
 
 ```/books/:bookId/```
 * BookShow
