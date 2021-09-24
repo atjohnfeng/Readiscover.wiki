@@ -21,7 +21,8 @@
                 author: "John Doe",
                 coverImg: "book1.png",
                 publishedDate: "10/14/2020"
-                description: "The start of the numbers trilogy, Book One is riveting as protagonist Won One goes on a journey to collect three rings.",
+                description: "The start of the numbers trilogy, Book One is riveting 
+                as protagonist Won One goes on a journey to collect three rings.",
             }
             2: {
                 id: 2,
