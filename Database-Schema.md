@@ -17,7 +17,8 @@
 |-------------|-----------|-----------------------|
 | `id`        | integer   | not null, primary key |
 | `title`     | string    | not null, indexed     |
-| `author_id` | integer   | not null, indexed, foreign key |
+| `author` | string   | not null, indexed, foreign key |
+| `publish date` | string | |
 | `cover_img_url`| string | |
 
 ## `reviews`
