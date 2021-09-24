@@ -20,4 +20,4 @@ Readiscover is a Goodreads clone, a social media platform where users can log bo
 ### 6. Comments (1 day)
 - Logged in users will be able to leave comments on reviews.
 - Logged in users will be able to delete or edit comments.
-### 7. Production README (.5 days)
+### 7. Production README (0.5 days)
