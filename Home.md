@@ -1,5 +1,7 @@
 Welcome to the Readiscover wiki!
 
+You can find Readiscover live [here(placeholder)](#)!
+
 # Readiscover Design Docs
 
 - [MVP List](MVP-List)
