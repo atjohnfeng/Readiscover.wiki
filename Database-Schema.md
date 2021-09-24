@@ -34,6 +34,9 @@
 | `created_at` | datetime | not null               |
 | `updated_at` | datetime  | not null              |
 
+* `book_id` is a foreign key for the `books` table.
+* `reviewer_id` is a foreign key for the `users` table.
+
 ## `bookshelves`
 
 | column name  | data type | details                |
@@ -44,3 +47,6 @@
 | `book_ids`    | array   | foreign key     |
 | `created_at` | datetime  | not null               |
 | `updated_at` | datetime  | not null               |
+
+* `user_id` is a foreign key for the `users` table.
+* `book_ids` is an array of foreign keys for the `books` table.
