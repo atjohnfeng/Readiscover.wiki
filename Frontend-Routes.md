@@ -1,6 +1,7 @@
 ### Frontend Routes
 ```/```
-* Splash
+* Splash (if not logged in)
+* IndexShow (if logged in)
 
 ```/login```
 * SessionForm
@@ -9,8 +10,13 @@
 * SessionForm
 
 ```/users/:userId```
-* ProfileComponent
 * UserShow
+
+```/users/:userId/bookshelves```
+*BookshelvesShow
+
+```/users/:userId/bookshelves/:bookshelfId```
+*BookshelfShow
 
 ```/books/:bookId/```
 * BookShow
