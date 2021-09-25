@@ -1,5 +1,5 @@
 MVP List
-Readiscover is a Goodreads clone, a social media platform where users can log books they have read or want to read. Users can also review books, and find information on books they are interested in.
+Rediscover the joy of reading. Readiscover is a Goodreads clone, a social media platform where users can log books they have read or want to read. Users can also review books, and find information on books they are interested in. Users may create bookshelves to organize their books, or use the pre-determined shelves of 'read' and 'to-be-read'.
 
 ### 1. Hosting on Heroku (0.5 days)
 ### 2. User auth, account creation, and demo (2 days)
