@@ -1,6 +1,6 @@
 Welcome to the Readiscover wiki!
 
-You can find Readiscover live [here(placeholder)](#)!
+You can find Readiscover live [here](https://readiscover.herokuapp.com/)!
 
 # Readiscover Design Docs
 
