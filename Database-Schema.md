@@ -21,6 +21,8 @@
 | `published_date` | string | |
 | `cover_img_url`| string | |
 | `description`| text | |
+| `created_at`      | datetime  | not null                  |
+| `updated_at`      | datetime  | not null                  |
 
 ## `reviews`
 
