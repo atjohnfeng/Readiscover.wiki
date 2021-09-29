@@ -19,7 +19,6 @@
 | `title`     | string    | not null, indexed     |
 | `author` | string   | not null, indexed, foreign key | 
 | `published_date` | date| |
-| `genre` | |
 | `cover_img_url`| string | |
 | `description`| text | |
 | `created_at`      | datetime  | not null                  |
