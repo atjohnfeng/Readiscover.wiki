@@ -17,7 +17,8 @@
 |-------------|-----------|-----------------------|
 | `id`        | integer   | not null, primary key |
 | `title`     | string    | not null, indexed     |
-| `author` | string   | not null, indexed, foreign key | 
+| `author` | string   | not null, indexed, foreign key |
+| `page_count` | integer | | 
 | `published_date` | date| |
 | `cover_img_url`| string | |
 | `description`| text | |
