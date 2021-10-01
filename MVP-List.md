@@ -15,7 +15,6 @@ Rediscover the joy of reading. Readiscover is a Goodreads clone, a social media 
 - Logged in users will be able to update their review or rating.
 ### 5. Bookshelves (2 days)
 - Users will be able to log books as read or to-be-read.
-- Users will be able to create custom shelves to categorize books.
 - Users will be able to remove books from their shelves.
 ### 6. Comments (1 day)
 - Logged in users will be able to leave comments on reviews.
