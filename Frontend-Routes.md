@@ -9,9 +9,6 @@
 ```/signup```
 * SessionForm
 
-```/users/:userId```
-* UserShow
-
 ```/users/:userId/bookshelves```
 * BookshelvesShow
 
