@@ -17,6 +17,6 @@ Rediscover the joy of reading. Readiscover is a Goodreads clone, a social media 
 - Users will be able to log books as read or to-be-read.
 - Users will be able to remove books from their shelves.
 ### 6. Search Bar (1 day)
-- Users will be able to use a search bar located in the navbar to search for books.
+- Users will be able to use a search bar located in the navbar to search for books by title or author.
 - Users will be able to click on results to bring them to the book page.
 ### 7. Production README (0.5 days)
