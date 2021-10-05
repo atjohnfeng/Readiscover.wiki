@@ -32,8 +32,9 @@
 | `id`         | integer   | not null, primary key |
 | `book_id`    | integer   | not null, indexed, foreign key     |
 | `reviewer_id`  | integer   | not null, indexed, foreign key     |
-| `rating`     | integer   | not null              |
-| `review`     | text      |                       |
+| `rating`     | integer   | not null unless review is not null              |
+| `title`     | string |                     |
+| `review`     | text      | not null unless rating is not null                      |
 | `created_at` | datetime | not null               |
 | `updated_at` | datetime  | not null              |
 
