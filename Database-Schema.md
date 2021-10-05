@@ -34,7 +34,7 @@
 | `reviewer_id`  | integer   | not null, indexed, foreign key     |
 | `rating`     | integer   | not null unless review is not null              |
 | `title`     | string |                     |
-| `review`     | text      | not null unless rating is not null                      |
+| `body`     | text      | not null unless rating is not null                      |
 | `created_at` | datetime | not null               |
 | `updated_at` | datetime  | not null              |
 
